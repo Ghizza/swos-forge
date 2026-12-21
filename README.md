@@ -23,6 +23,8 @@ It allows you to modify the following:
 - Edit **nationality**, **role** (`G`, `RB`, `D`, `LB`, `RW`, `M`, `LW`, `A`), **value**, **form** (`-102..100`) & **In-Form** status (with live actual-value preview), and **appearance** (skin tone and hair)
 - **Search, filter, and sort** the squad table by name, shirt number, position, status, nation, in-form flag, or minimum skill sum
 
+![Screenshot](screenshot.png)
+
 **Safety & workflow**
 - **Undo / Redo** (`Ctrl+Z` / `Ctrl+Y`) for every edit
 - **Change preview & warnings** before saving
@@ -73,6 +75,8 @@ L'applicazione consente di modificare i seguenti elementi:
 - Modificare la **situazione disciplinare** (cartellini e squalifiche per competizione) e azzerare tutto con un clic (**Remove all players cards**)
 - Modificare **nazionalità**, **ruolo** (`G`, `RB`, `D`, `LB`, `RW`, `M`, `LW`, `A`), **valore**, **forma** (`-102..100`) e stato **In-Form** (con anteprima in tempo reale del valore effettivo), e **aspetto** (colore della pelle e capelli)
 - **Cercare, filtrare e ordinare** la tabella della rosa per nome, numero di maglia, ruolo, stato, nazionalità, stato In-Form o somma minima delle abilità
+
+![Screenshot](screenshot.png)
 
 **Sicurezza e flusso di lavoro**
 - **Undo / Redo** (`Ctrl+Z` / `Ctrl+Y`) su ogni modifica
