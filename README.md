@@ -1,5 +1,4 @@
 # SWOS Forge
-A career editor for SWOS United &amp; 96/97
 
 **🇬🇧 [English](#overview)** | 🇮🇹 **[Italiano](#panoramica)**
 
