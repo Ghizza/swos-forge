@@ -17,7 +17,7 @@ It allows you to modify the following:
 
 **Players**
 - Edit **shirt number** (`1–99`) with duplicate detection, plus a one-click **Fix duplicate #** action
-- Edit **abilities** (`PA`, `VE`, `HE`, `TA`, `CO`, `SP`, `FI` from `0` to `7`)
+- Edit **skills** (`PA`, `VE`, `HE`, `TA`, `CO`, `SP`, `FI` from `0` to `7`)
 - Edit **health status** (injuries) and heal the whole squad at once (**Set all players fit**)
 - Edit **disciplinary status** (cards and suspensions per competition) and clear all cards/bans at once (**Remove all players cards**)
 - Edit **nationality**, **role** (`G`, `RB`, `D`, `LB`, `RW`, `M`, `LW`, `A`), **value**, **form** (`-102..100`) & **In-Form** status (with live actual-value preview), and **appearance** (skin tone and hair)
