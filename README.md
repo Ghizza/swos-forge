@@ -46,35 +46,38 @@ It allows you to modify the following:
 
 The application is distributed as a Python script and is not compiled: Python 3 must be installed on your system. Contributions to improve and expand the project are welcome!
 
-#### Usage
+#### Credits & Acknowledgements
 
-Run the graphical editor:
+SWOS Forge was created by **Ghizza** through vibe coding, complemented by targeted manual edits. Special thanks and credit go to **aerofan**, whose ongoing contributions play a key role in continuously expanding and improving the project.
+
+#### Usage
 
 - **Windows:**
 
-```bash
+~~~bash
 python SWOSForge_XX.py
-```
+~~~
 
 - **macOS / Linux:**
 
-```bash
+~~~bash
 python3 SWOSForge_XX.py
-```
+~~~
 
 You can also open a `.CAR` file directly:
 
 - **Windows:**
 
-```bash
+~~~bash
 python SWOSForge_XX.py path/to/SAVE.CAR
-```
+~~~
 
 - **macOS / Linux:**
 
-```bash
+~~~bash
 python3 SWOSForge_XX.py path/to/SAVE.CAR
-```
+~~~
+
 #### Requirements
 
 - **Python 3.8 or newer**.
@@ -98,28 +101,28 @@ No other third-party Python packages are required for normal use.
 - Install Python 3 and Tkinter using your distribution's package manager.
 - On Ubuntu/Debian, run:
 
-```bash
+~~~bash
 sudo apt update
 sudo apt install python3 python3-tk
-```
+~~~
 
 Verify the installation:
 
-```bash
+~~~bash
 python3 --version
-```
+~~~
 
 On Windows, you can use:
 
-```bash
+~~~bash
 python --version
-```
+~~~
 
 To check that Tkinter is available on Linux, run:
 
-```bash
+~~~bash
 python3 -m tkinter
-```
+~~~
 
 A small test window should open. If it does not, install the Tkinter package provided by your Linux distribution.
 
@@ -167,35 +170,37 @@ L'applicazione consente di modificare:
 
 L'applicazione viene distribuita come script Python e non è compilata: è necessario che Python 3 sia installato sul sistema. Sono graditi contributi per migliorare e ampliare il progetto!
 
-#### Utilizzo
+#### Crediti e ringraziamenti
 
-Avviare l'editor grafico:
+SWOS Forge è stato realizzato da **Ghizza** tramite vibe coding, integrato da alcune modifiche manuali. Un ringraziamento e un credito speciale vanno ad **aerofan**, il cui contributo costante è fondamentale per estendere e migliorare continuamente l'applicazione.
+
+#### Utilizzo
 
 - **Windows:**
 
-```bash
+~~~bash
 python SWOSForge_XX.py
-```
+~~~
 
 - **macOS / Linux:**
 
-```bash
+~~~bash
 python3 SWOSForge_XX.py
-```
+~~~
 
 È anche possibile aprire direttamente un file `.CAR`:
 
 - **Windows:**
 
-```bash
+~~~bash
 python SWOSForge_XX.py path/to/SAVE.CAR
-```
+~~~
 
 - **macOS / Linux:**
 
-```bash
+~~~bash
 python3 SWOSForge_XX.py path/to/SAVE.CAR
-```
+~~~
 
 #### Requisiti
 
@@ -220,27 +225,27 @@ Per il normale utilizzo non sono richiesti altri pacchetti Python di terze parti
 - Installa Python 3 e Tkinter utilizzando il gestore pacchetti della tua distribuzione.
 - Su Ubuntu/Debian, esegui:
 
-```bash
+~~~bash
 sudo apt update
 sudo apt install python3 python3-tk
-```
+~~~
 
 Verifica l'installazione:
 
-```bash
+~~~bash
 python3 --version
-```
+~~~
 
-Su Windows puoi utilizzare:
+On Windows, you can use:
 
-```bash
+~~~bash
 python --version
-```
+~~~
 
-Per verificare che Tkinter sia disponibile su Linux, esegui:
+To check that Tkinter is available on Linux, run:
 
-```bash
+~~~bash
 python3 -m tkinter
-```
+~~~
 
 Dovrebbe aprirsi una piccola finestra di test. In caso contrario, installa il pacchetto Tkinter fornito dalla tua distribuzione Linux.
