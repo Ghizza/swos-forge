@@ -1,4 +1,3 @@
-<textarea rows="35" cols="100" readonly>
 # SWOS Forge
 
 **🇬🇧 [English](#overview)** | **🇮🇹 [Italiano](#panoramica)**
@@ -250,4 +249,3 @@ python3 -m tkinter
 Dovrebbe aprirsi una piccola finestra di test. In caso contrario, installa il pacchetto Tkinter fornito dalla tua distribuzione Linux.
 
 \* **Importante per SWOS 2020:** mantieni il file `.DB` corrispondente nella stessa cartella del salvataggio `.CAR`, con lo stesso nome di base. SWOS Forge utilizza questo file associato per distinguere i salvataggi di SWOS 2020 da quelli di SWOS 96/97. Se il file `.DB` è assente, un salvataggio di SWOS 2020 potrebbe essere identificato come SWOS 96/97.
-</textarea>
