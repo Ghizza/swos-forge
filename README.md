@@ -19,13 +19,6 @@ SWOS Forge automatically identifies the game version when opening a career save.
 
 It allows you to modify the following:
 
-**Managed team**
-- Edit **Home & Away kits** with a live preview and a **Swap Home / Away** button.
-- SWOS United supports all **50 colours** and **10 shirt patterns**.
-- SWOS 2020 and SWOS 96/97 support the classic **10 colours** and **4 shirt styles**.
-- Set the **bank balance** to a specific amount or choose from presets (up to €100,000,000).
-- **Reset transfer totals** (buys, sales and season transfer slots).
-
 **Players**
 - Edit the seven **skills** (`PA`, `VE`, `HE`, `TA`, `CO`, `SP`, `FI`), each from `0` to `7`.
 - Edit **nationality**, **role** (`G`, `RB`, `D`, `LB`, `RW`, `M`, `LW`, `A`), **value**, **form** (`-102..100`), **In-Form** status (with a live actual-value preview), and **appearance** (skin tone and hair).
@@ -34,6 +27,13 @@ It allows you to modify the following:
 - Edit **shirt numbers** (with duplicate detection and a one-click **Fix duplicate #** action).
 - **Search, filter and sort** the squad by name, shirt number, position, status, nation, In-Form status, skills and other table columns.
 - View player skills with optional colour highlighting and rating stars.
+
+**Club**
+- Edit **Home & Away kits** with a live preview and a **Swap Home / Away** button.
+- SWOS United supports all **50 colours** and **10 shirt patterns**.
+- SWOS 2020 and SWOS 96/97 support the classic **10 colours** and **4 shirt styles**.
+- Set the **bank balance** to a specific amount or choose from presets (up to €100,000,000).
+- **Reset transfer totals** (buys, sales and season transfer slots).
 
 ![Screenshot](screenshot.png)
 
@@ -141,13 +141,6 @@ SWOS Forge identifica automaticamente la versione del gioco quando viene aperto 
 
 L'applicazione consente di modificare:
 
-**Squadra gestita**
-- Modificare le **divise Home e Away** con anteprima in tempo reale e un pulsante **Swap Home / Away** per scambiarle.
-- SWOS United supporta tutti i **50 colori** e i **10 motivi delle maglie**.
-- SWOS 2020 e SWOS 96/97 supportano i classici **10 colori** e i **4 stili di maglia**.
-- Impostare il **saldo bancario** a un importo specifico oppure scegliere tra valori predefiniti (fino a €100.000.000).
-- **Azzerare i totali dei trasferimenti** (acquisti, vendite e slot trasferimenti stagionali).
-
 **Giocatori**
 - Modificare le sette **abilità** (`PA`, `VE`, `HE`, `TA`, `CO`, `SP`, `FI`), ciascuna con valori da `0` a `7`.
 - Modificare **nazionalità**, **ruolo** (`G`, `RB`, `D`, `LB`, `RW`, `M`, `LW`, `A`), **valore**, **forma** (`-102..100`), stato **In-Form** (con anteprima in tempo reale del valore effettivo) e **aspetto** (carnagione e capelli).
@@ -156,6 +149,13 @@ L'applicazione consente di modificare:
 - Modificare i **numeri di maglia**, con rilevamento dei duplicati e un'azione **Fix duplicate #** eseguibile con un solo clic.
 - **Cercare, filtrare e ordinare** la rosa per nome, numero di maglia, posizione, stato, nazionalità, stato In-Form, abilità e altre colonne della tabella.
 - Visualizzare le abilità dei giocatori con evidenziazione opzionale a colori e stelle di valutazione.
+
+**Squadra**
+- Modificare le **divise Home e Away** con anteprima in tempo reale e un pulsante **Swap Home / Away** per scambiarle.
+- SWOS United supporta tutti i **50 colori** e i **10 motivi delle maglie**.
+- SWOS 2020 e SWOS 96/97 supportano i classici **10 colori** e i **4 stili di maglia**.
+- Impostare il **saldo bancario** a un importo specifico oppure scegliere tra valori predefiniti (fino a €100.000.000).
+- **Azzerare i totali dei trasferimenti** (acquisti, vendite e slot trasferimenti stagionali).
 
 ![Screenshot](screenshot.png)
 
