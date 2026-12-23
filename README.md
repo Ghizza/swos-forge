@@ -1,3 +1,4 @@
+<textarea rows="35" cols="100" readonly>
 # SWOS Forge
 
 **🇬🇧 [English](#overview)** | **🇮🇹 [Italiano](#panoramica)**
@@ -10,12 +11,10 @@
 
 **Supported SWOS versions:**
 1. **Sensible World of Soccer United**
-2. **Sensible World of Soccer 2020**
+2. **Sensible World of Soccer 2020\***
 3. **Sensible World of Soccer 96/97**
 
 SWOS Forge automatically identifies the game version when opening a career save.
-
-**Important for SWOS 2020:** keep the matching `.DB` file in the same folder as the `.CAR` save, with the same base filename. SWOS Forge uses this companion file to distinguish SWOS 2020 saves from SWOS 96/97 saves. If the `.DB` file is missing, a SWOS 2020 save may be identified as SWOS 96/97.
 
 It allows you to modify the following:
 
@@ -126,6 +125,8 @@ python3 -m tkinter
 
 A small test window should open. If it does not, install the Tkinter package provided by your Linux distribution.
 
+\* **Important for SWOS 2020:** keep the matching `.DB` file in the same folder as the `.CAR` save, with the same base filename. SWOS Forge uses this companion file to distinguish SWOS 2020 saves from SWOS 96/97 saves. If the `.DB` file is missing, a SWOS 2020 save may be identified as SWOS 96/97.
+
 ---
 
 ### Panoramica
@@ -134,12 +135,10 @@ A small test window should open. If it does not, install the Tkinter package pro
 
 **Versioni di SWOS supportate:**
 1. **Sensible World of Soccer United**
-2. **Sensible World of Soccer 2020**
+2. **Sensible World of Soccer 2020\***
 3. **Sensible World of Soccer 96/97**
 
 SWOS Forge identifica automaticamente la versione del gioco quando viene aperto un salvataggio di carriera.
-
-**Importante per SWOS 2020:** mantieni il file `.DB` corrispondente nella stessa cartella del salvataggio `.CAR`, con lo stesso nome di base. SWOS Forge utilizza questo file associato per distinguere i salvataggi di SWOS 2020 da quelli di SWOS 96/97. Se il file `.DB` è assente, un salvataggio di SWOS 2020 potrebbe essere identificato come SWOS 96/97.
 
 L'applicazione consente di modificare:
 
@@ -249,3 +248,6 @@ python3 -m tkinter
 ~~~
 
 Dovrebbe aprirsi una piccola finestra di test. In caso contrario, installa il pacchetto Tkinter fornito dalla tua distribuzione Linux.
+
+\* **Importante per SWOS 2020:** mantieni il file `.DB` corrispondente nella stessa cartella del salvataggio `.CAR`, con lo stesso nome di base. SWOS Forge utilizza questo file associato per distinguere i salvataggi di SWOS 2020 da quelli di SWOS 96/97. Se il file `.DB` è assente, un salvataggio di SWOS 2020 potrebbe essere identificato come SWOS 96/97.
+</textarea>
