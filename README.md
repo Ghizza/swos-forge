@@ -53,13 +53,13 @@ Run the graphical editor:
 - **Windows:**
 
 ```bash
-python SWOSForge_4.0.py
+python SWOSForge_XX.py
 ```
 
 - **macOS / Linux:**
 
 ```bash
-python3 SWOSForge_4.0.py
+python3 SWOSForge_XX.py
 ```
 
 You can also open a `.CAR` file directly:
@@ -67,13 +67,13 @@ You can also open a `.CAR` file directly:
 - **Windows:**
 
 ```bash
-python SWOSForge_4.0.py path/to/SAVE.CAR
+python SWOSForge_XX.py path/to/SAVE.CAR
 ```
 
 - **macOS / Linux:**
 
 ```bash
-python3 SWOSForge_4.0.py path/to/SAVE.CAR
+python3 SWOSForge_XX.py path/to/SAVE.CAR
 ```
 #### Requirements
 
@@ -174,13 +174,13 @@ Avviare l'editor grafico:
 - **Windows:**
 
 ```bash
-python SWOSForge_4.0.py
+python SWOSForge_XX.py
 ```
 
 - **macOS / Linux:**
 
 ```bash
-python3 SWOSForge_4.0.py
+python3 SWOSForge_XX.py
 ```
 
 È anche possibile aprire direttamente un file `.CAR`:
@@ -188,13 +188,13 @@ python3 SWOSForge_4.0.py
 - **Windows:**
 
 ```bash
-python SWOSForge_4.0.py path/to/SAVE.CAR
+python SWOSForge_XX.py path/to/SAVE.CAR
 ```
 
 - **macOS / Linux:**
 
 ```bash
-python3 SWOSForge_4.0.py path/to/SAVE.CAR
+python3 SWOSForge_XX.py path/to/SAVE.CAR
 ```
 
 #### Requisiti
