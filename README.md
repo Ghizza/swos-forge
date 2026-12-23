@@ -6,104 +6,243 @@
 
 ### Overview
 
-**SWOS Forge** is a Python (Tkinter) application for editing `.car` career save files from both **Sensible World of Soccer United** (JSON format) and **Sensible World of Soccer 96/97** (binary format). It automatically detects the save format when opening a file.
+**SWOS Forge** is a Python application for editing `.CAR` career save files from **Sensible World of Soccer (SWOS)**.
+
+**Supported SWOS versions:**
+1. **Sensible World of Soccer United**
+2. **Sensible World of Soccer 2020**
+3. **Sensible World of Soccer 96/97**
+
+SWOS Forge automatically identifies the game version when opening a career save.
+
+**Important for SWOS 2020:** keep the matching `.DB` file in the same folder as the `.CAR` save, with the same base filename. SWOS Forge uses this companion file to distinguish SWOS 2020 saves from SWOS 96/97 saves. If the `.DB` file is missing, a SWOS 2020 save may be identified as SWOS 96/97.
 
 It allows you to modify the following:
 
 **Managed team**
-- Edit **Home & Away kits** with live preview, including a **Swap Home / Away** button (supports all 50 colours and 10 shirt patterns in SWOS United, and the classic 4 styles / 10 colours in SWOS 96/97)
-- Set the **bank balance** to a specific amount or pick from presets (up to €100,000,000)
-- **Reset transfer totals** (buys, sales, and season transfer slots)
+- Edit **Home & Away kits** with a live preview and a **Swap Home / Away** button.
+- SWOS United supports all **50 colours** and **10 shirt patterns**.
+- SWOS 2020 and SWOS 96/97 support the classic **10 colours** and **4 shirt styles**.
+- Set the **bank balance** to a specific amount or choose from presets (up to €100,000,000).
+- **Reset transfer totals** (buys, sales and season transfer slots).
 
 **Players**
-- Edit **shirt number** (`1–99`) with duplicate detection, plus a one-click **Fix duplicate #** action
-- Edit **skills** (`PA`, `VE`, `HE`, `TA`, `CO`, `SP`, `FI` from `0` to `7`)
-- Edit **health status** (injuries) and heal the whole squad at once (**Set all players fit**)
-- Edit **disciplinary status** (cards and suspensions per competition) and clear all cards/bans at once (**Remove all players cards**)
-- Edit **nationality**, **role** (`G`, `RB`, `D`, `LB`, `RW`, `M`, `LW`, `A`), **value**, **form** (`-102..100`) & **In-Form** status (with live actual-value preview), and **appearance** (skin tone and hair)
-- **Search, filter, and sort** the squad table by name, shirt number, position, status, nation, in-form flag, or minimum skill sum
+- Edit the seven **skills** (`PA`, `VE`, `HE`, `TA`, `CO`, `SP`, `FI`), each from `0` to `7`.
+- Edit **nationality**, **role** (`G`, `RB`, `D`, `LB`, `RW`, `M`, `LW`, `A`), **value**, **form** (`-102..100`), **In-Form** status (with a live actual-value preview), and **appearance** (skin tone and hair).
+- Edit **health status** (injuries) and heal the whole squad at once (**Set all fit**).
+- Edit **disciplinary status** (cards and suspensions per competition) and clear all players' cards at once (**Clear all cards**).
+- Edit **shirt numbers** (with duplicate detection and a one-click **Fix duplicate #** action).
+- **Search, filter and sort** the squad by name, shirt number, position, status, nation, In-Form status, skills and other table columns.
+- View player skills with optional colour highlighting and rating stars.
 
 ![Screenshot](screenshot.png)
 
 **Safety & workflow**
-- **Undo / Redo** (`Ctrl+Z` / `Ctrl+Y`) for every edit
-- **Change preview & warnings** before saving
-- **Automatic backups** beside the edited file (`NAME.bak` for the original file + rotating `NAME.prev1.bak`..`NAME.prev3.bak`)
-- Optional drag-and-drop support if `tkinterdnd2` is installed (`pip install tkinterdnd2`)
-- **Command-line tools** (`info`, `check`, `set-balance`, `fit-all`, `clear-cards`, `selftest`)
+- **Undo / Redo** (`Ctrl+Z` / `Ctrl+Y`) for edits.
+- **Change preview and warnings** before saving.
+- **Automatic backups** beside the edited file: `NAME.bak` preserves the original file before the first change, while `NAME.prev1.bak` to `NAME.prev3.bak` keep the three most recent previous versions.
+- **Recent files** and remembered working folders.
+- Optional drag-and-drop support with `tkinterdnd2` (`pip install tkinterdnd2`).
+- **Command-line tools** to inspect and check saves, change the bank balance, fit all players, clear cards and run the built-in tests.
 
-The app was initially developed with vibe coding and refined manually. It is not compiled yet: Python 3 must be installed on your operating system. Contributions to improve and expand it are welcome!
+The application is distributed as a Python script and is not compiled: Python 3 must be installed on your system. Contributions to improve and expand the project are welcome!
 
 #### Usage
 
 Run the graphical editor:
+
+- **Windows:**
+
 ```bash
-python SWOSForge_3.0.py
+python SWOSForge_4.0.py
 ```
-Or pass a `.car` file directly:
+
+- **macOS / Linux:**
+
 ```bash
-python SWOSForge_3.0.py path/to/SAVE.CAR
+python3 SWOSForge_4.0.py
 ```
 
-#### Installing Python
+You can also open a `.CAR` file directly:
 
-To run SWOS Forge, you need **Python 3.8+** (with Tkinter) installed on your system:
+- **Windows:**
 
-- **Windows**: Download the official installer from [python.org/downloads](https://www.python.org/downloads/) and run it. **Important:** check **"Add Python to PATH"** during installation.
-- **macOS**: Download the installer from [python.org/downloads](https://www.python.org/downloads/) and run the `.pkg` file, or install via Homebrew with `brew install python`.
-- **Linux**: Install Python 3 and Tkinter via your package manager (e.g. `sudo apt install python3 python3-tk` on Ubuntu/Debian).
+```bash
+python SWOSForge_4.0.py path/to/SAVE.CAR
+```
 
-Verify the installation by opening a terminal or command prompt and running `python --version` (Windows) or `python3 --version` (macOS/Linux).
+- **macOS / Linux:**
+
+```bash
+python3 SWOSForge_4.0.py path/to/SAVE.CAR
+```
+#### Requirements
+
+- **Python 3.8 or newer**.
+- **Tkinter** is required for the graphical interface.
+- **tkinterdnd2** is optional and only required for drag-and-drop support.
+
+No other third-party Python packages are required for normal use.
+
+#### Installing Python and Tkinter
+
+**Windows**
+- Download Python from [python.org/downloads](https://www.python.org/downloads/) and run the installer.
+- Make sure to select **"Add Python to PATH"** during installation.
+- Tkinter is normally included with the standard Windows installer.
+
+**macOS**
+- Install Python 3 from [python.org/downloads](https://www.python.org/downloads/).
+- You can also use Homebrew (`brew install python`). Make sure your Python installation includes Tkinter.
+
+**Linux**
+- Install Python 3 and Tkinter using your distribution's package manager.
+- On Ubuntu/Debian, run:
+
+```bash
+sudo apt update
+sudo apt install python3 python3-tk
+```
+
+Verify the installation:
+
+```bash
+python3 --version
+```
+
+On Windows, you can use:
+
+```bash
+python --version
+```
+
+To check that Tkinter is available on Linux, run:
+
+```bash
+python3 -m tkinter
+```
+
+A small test window should open. If it does not, install the Tkinter package provided by your Linux distribution.
 
 ---
 
 ### Panoramica
 
-**SWOS Forge** è un'applicazione Python (Tkinter) per modificare i file di salvataggio carriera `.car` di **Sensible World of Soccer United** (formato JSON) e **Sensible World of Soccer 96/97** (formato binario). Il programma riconosce automaticamente il formato del file all'apertura.
+**SWOS Forge** è un'applicazione Python per modificare i file di salvataggio delle carriere (`.CAR`) di **Sensible World of Soccer (SWOS)**.
 
-L'applicazione consente di modificare i seguenti elementi:
+**Versioni di SWOS supportate:**
+1. **Sensible World of Soccer United**
+2. **Sensible World of Soccer 2020**
+3. **Sensible World of Soccer 96/97**
 
-**Squadra**
-- Modificare le **divise (casa e trasferta)** con anteprima grafica e pulsante **Swap Home / Away** (supporta tutti i 50 colori e i 10 pattern di SWOS United, oltre ai 4 stili e 10 colori classici di SWOS 96/97)
-- Impostare il **budget** a un importo specifico o sceglierlo dai preset (fino a 100.000.000 €)
-- **Azzerare i contatori dei trasferimenti** (acquisti, cessioni e slot stagionali)
+SWOS Forge identifica automaticamente la versione del gioco quando viene aperto un salvataggio di carriera.
+
+**Importante per SWOS 2020:** mantieni il file `.DB` corrispondente nella stessa cartella del salvataggio `.CAR`, con lo stesso nome di base. SWOS Forge utilizza questo file associato per distinguere i salvataggi di SWOS 2020 da quelli di SWOS 96/97. Se il file `.DB` è assente, un salvataggio di SWOS 2020 potrebbe essere identificato come SWOS 96/97.
+
+L'applicazione consente di modificare:
+
+**Squadra gestita**
+- Modificare le **divise Home e Away** con anteprima in tempo reale e un pulsante **Swap Home / Away** per scambiarle.
+- SWOS United supporta tutti i **50 colori** e i **10 motivi delle maglie**.
+- SWOS 2020 e SWOS 96/97 supportano i classici **10 colori** e i **4 stili di maglia**.
+- Impostare il **saldo bancario** a un importo specifico oppure scegliere tra valori predefiniti (fino a €100.000.000).
+- **Azzerare i totali dei trasferimenti** (acquisti, vendite e slot trasferimenti stagionali).
 
 **Giocatori**
-- Modificare il **numero di maglia** (`1–99`) con controllo anti-doppioni e pulsante **Fix duplicate #** per sistemare automaticamente eventuali numeri duplicati
-- Modificare le **abilità** (`PA`, `VE`, `HE`, `TA`, `CO`, `SP`, `FI` da `0` a `7`)
-- Modificare lo **stato di salute** (infortuni) e guarire l'intera rosa con un clic (**Set all players fit**)
-- Modificare la **situazione disciplinare** (cartellini e squalifiche per competizione) e azzerare tutto con un clic (**Remove all players cards**)
-- Modificare **nazionalità**, **ruolo** (`G`, `RB`, `D`, `LB`, `RW`, `M`, `LW`, `A`), **valore**, **forma** (`-102..100`) e stato **In-Form** (con anteprima in tempo reale del valore effettivo), e **aspetto** (colore della pelle e capelli)
-- **Cercare, filtrare e ordinare** la tabella della rosa per nome, numero di maglia, ruolo, stato, nazionalità, stato In-Form o somma minima delle abilità
+- Modificare le sette **abilità** (`PA`, `VE`, `HE`, `TA`, `CO`, `SP`, `FI`), ciascuna con valori da `0` a `7`.
+- Modificare **nazionalità**, **ruolo** (`G`, `RB`, `D`, `LB`, `RW`, `M`, `LW`, `A`), **valore**, **forma** (`-102..100`), stato **In-Form** (con anteprima in tempo reale del valore effettivo) e **aspetto** (carnagione e capelli).
+- Modificare lo **stato di salute** (infortuni) e rimettere in forma l'intera rosa in una sola volta (**Set all fit**).
+- Modificare lo **stato disciplinare** (cartellini e squalifiche per competizione) e azzerare i cartellini di tutti i giocatori in una sola volta (**Clear all cards**).
+- Modificare i **numeri di maglia**, con rilevamento dei duplicati e un'azione **Fix duplicate #** eseguibile con un solo clic.
+- **Cercare, filtrare e ordinare** la rosa per nome, numero di maglia, posizione, stato, nazionalità, stato In-Form, abilità e altre colonne della tabella.
+- Visualizzare le abilità dei giocatori con evidenziazione opzionale a colori e stelle di valutazione.
 
 ![Screenshot](screenshot.png)
 
-**Sicurezza e flusso di lavoro**
-- **Undo / Redo** (`Ctrl+Z` / `Ctrl+Y`) su ogni modifica
-- **Anteprima delle modifiche e avvisi** prima del salvataggio
-- **Backup automatici** accanto al file modificato (`NAME.bak` per il file originale + rotazione `NAME.prev1.bak`..`NAME.prev3.bak`)
-- Supporto opzionale al drag-and-drop installando `tkinterdnd2` (`pip install tkinterdnd2`)
-- **Comandi da terminale** (`info`, `check`, `set-balance`, `fit-all`, `clear-cards`, `selftest`)
+**Sicurezza e gestione del lavoro**
+- **Annulla / Ripristina** (`Ctrl+Z` / `Ctrl+Y`) per le modifiche.
+- **Anteprima delle modifiche e avvisi** prima del salvataggio.
+- **Backup automatici** accanto al file modificato: `NOME.bak` conserva il file originale prima della prima modifica, mentre da `NOME.prev1.bak` a `NOME.prev3.bak` vengono mantenute le tre versioni precedenti più recenti.
+- **File recenti** e cartelle di lavoro memorizzate.
+- Supporto opzionale al trascinamento dei file (drag-and-drop) tramite `tkinterdnd2` (`pip install tkinterdnd2`).
+- **Strumenti da riga di comando** per esaminare e verificare i salvataggi, modificare il saldo bancario, rimettere in forma tutti i giocatori, azzerare i cartellini ed eseguire i test integrati.
 
-L'applicazione è stata sviluppata inizialmente in vibe coding e poi rifinita manualmente. Al momento non è ancora disponibile una versione compilata: per eseguirla è necessario avere Python 3 installato sul proprio sistema operativo. I contributi per correggere, migliorare ed espandere il progetto sono i benvenuti!
+L'applicazione viene distribuita come script Python e non è compilata: è necessario che Python 3 sia installato sul sistema. Sono graditi contributi per migliorare e ampliare il progetto!
 
-#### Avvio
+#### Utilizzo
 
-Per avviare l'editor grafico:
+Avviare l'editor grafico:
+
+- **Windows:**
+
 ```bash
-python SWOSForge_3.0.py
+python SWOSForge_4.0.py
 ```
-Oppure aprendo direttamente un file `.car`:
+
+- **macOS / Linux:**
+
 ```bash
-python SWOSForge_3.0.py percorso/al/SAVE.CAR
+python3 SWOSForge_4.0.py
 ```
 
-#### Installazione di Python
+È anche possibile aprire direttamente un file `.CAR`:
 
-Per eseguire SWOS Forge è necessario avere **Python 3.8+** (con Tkinter) installato sul proprio sistema:
+- **Windows:**
 
-- **Windows**: scaricare il programma di installazione ufficiale da [python.org/downloads](https://www.python.org/downloads/) ed eseguirlo. **Importante:** durante l'installazione, selezionare la casella **"Add Python to PATH"**.
-- **macOS**: scaricare il programma di installazione da [python.org/downloads](https://www.python.org/downloads/) ed eseguire il file `.pkg`, oppure usare Homebrew con `brew install python`.
-- **Linux**: installare Python 3 e Tkinter tramite il gestore pacchetti della propria distribuzione (ad esempio `sudo apt install python3 python3-tk` su Ubuntu/Debian).
+```bash
+python SWOSForge_4.0.py path/to/SAVE.CAR
+```
 
-Al termine dell'installazione, verificare aprendo un terminale o il prompt dei comandi ed eseguendo `python --version` (Windows) o `python3 --version` (macOS/Linux).
+- **macOS / Linux:**
+
+```bash
+python3 SWOSForge_4.0.py path/to/SAVE.CAR
+```
+
+#### Requisiti
+
+- **Python 3.8 o versione successiva**.
+- **Tkinter** è necessario per l'interfaccia grafica.
+- **tkinterdnd2** è opzionale ed è necessario solo per il supporto al trascinamento dei file (drag-and-drop).
+
+Per il normale utilizzo non sono richiesti altri pacchetti Python di terze parti.
+
+#### Installazione di Python e Tkinter
+
+**Windows**
+- Scarica Python da [python.org/downloads](https://www.python.org/downloads/) ed esegui il programma di installazione.
+- Durante l'installazione, assicurati di selezionare **"Add Python to PATH"**.
+- Tkinter è normalmente incluso nel programma di installazione standard di Windows.
+
+**macOS**
+- Installa Python 3 da [python.org/downloads](https://www.python.org/downloads/).
+- In alternativa, puoi utilizzare Homebrew (`brew install python`). Assicurati che la tua installazione di Python includa Tkinter.
+
+**Linux**
+- Installa Python 3 e Tkinter utilizzando il gestore pacchetti della tua distribuzione.
+- Su Ubuntu/Debian, esegui:
+
+```bash
+sudo apt update
+sudo apt install python3 python3-tk
+```
+
+Verifica l'installazione:
+
+```bash
+python3 --version
+```
+
+Su Windows puoi utilizzare:
+
+```bash
+python --version
+```
+
+Per verificare che Tkinter sia disponibile su Linux, esegui:
+
+```bash
+python3 -m tkinter
+```
+
+Dovrebbe aprirsi una piccola finestra di test. In caso contrario, installa il pacchetto Tkinter fornito dalla tua distribuzione Linux.
