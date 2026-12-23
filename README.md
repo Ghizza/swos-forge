@@ -43,7 +43,6 @@ It allows you to modify the following:
 - **Automatic backups** beside the edited file: `NAME.bak` preserves the original file before the first change, while `NAME.prev1.bak` to `NAME.prev3.bak` keep the three most recent previous versions.
 - **Recent files** and remembered working folders.
 - Optional drag-and-drop support with `tkinterdnd2` (`pip install tkinterdnd2`).
-- **Command-line tools** to inspect and check saves, change the bank balance, fit all players, clear cards and run the built-in tests.
 
 The application is distributed as a Python script and is not compiled: Python 3 must be installed on your system. Contributions to improve and expand the project are welcome!
 
@@ -165,7 +164,6 @@ L'applicazione consente di modificare:
 - **Backup automatici** accanto al file modificato: `NOME.bak` conserva il file originale prima della prima modifica, mentre da `NOME.prev1.bak` a `NOME.prev3.bak` vengono mantenute le tre versioni precedenti più recenti.
 - **File recenti** e cartelle di lavoro memorizzate.
 - Supporto opzionale al trascinamento dei file (drag-and-drop) tramite `tkinterdnd2` (`pip install tkinterdnd2`).
-- **Strumenti da riga di comando** per esaminare e verificare i salvataggi, modificare il saldo bancario, rimettere in forma tutti i giocatori, azzerare i cartellini ed eseguire i test integrati.
 
 L'applicazione viene distribuita come script Python e non è compilata: è necessario che Python 3 sia installato sul sistema. Sono graditi contributi per migliorare e ampliare il progetto!
 
