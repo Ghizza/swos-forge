@@ -46,8 +46,8 @@ The application is distributed as a Python script and is not compiled: Python 3 
 
 #### Credits & Acknowledgements
 
-SWOS Forge was created by **Ghizza** through vibe coding, complemented by targeted manual edits. Special thanks and credit go to **aerofan**, whose ongoing contributions play a key role in continuously expanding and improving the project.
-The app uses the beautiful [Flexoki](https://stephango.com/flexoki) colour scheme created by [Steph Ango](https://stephango.com/).
+- Special thanks and credit go to **aerofan**, whose ongoing contributions play a key role in continuously expanding and improving the project.
+- The app uses the beautiful [Flexoki](https://stephango.com/flexoki) colour scheme created by [Steph Ango](https://stephango.com/).
 
 #### Usage
 
@@ -171,8 +171,8 @@ L'applicazione viene distribuita come script Python e non è compilata: è neces
 
 #### Crediti e ringraziamenti
 
-SWOS Forge è stato realizzato da **Ghizza** tramite vibe coding, integrato da alcune modifiche manuali. Un ringraziamento e un credito speciale vanno ad **aerofan**, il cui contributo costante è fondamentale per estendere e migliorare continuamente l'applicazione.  
-L'app utilizza il bellissimo schema colori [Flexoki](https://stephango.com/flexoki) creato da [Steph Ango](https://stephango.com/).
+- Un ringraziamento e un credito speciale vanno ad **aerofan**, il cui contributo costante è fondamentale per estendere e migliorare continuamente l'applicazione.  
+- L'app utilizza il bellissimo schema colori [Flexoki](https://stephango.com/flexoki) creato da [Steph Ango](https://stephango.com/).
 
 #### Utilizzo
 
