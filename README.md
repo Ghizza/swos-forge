@@ -6,7 +6,8 @@
 
 ### Overview
 
-**SWOS Forge** is a Python application for editing `.CAR` career save files from **Sensible World of Soccer (SWOS)**.
+**SWOS Forge** is an application for editing `.CAR` career save files from **Sensible World of Soccer (SWOS)**.  
+It's aAvailable as a **Linux AppImage** and as a **Python** script. A Windows `.exe` is coming soon.
 
 **Supported SWOS versions:**
 1. **Sensible World of Soccer United**
@@ -42,7 +43,15 @@ It allows you to modify the following:
 - **Recent files** and remembered working folders.
 - Optional drag-and-drop support with `tkinterdnd2` (`pip install tkinterdnd2`).
 
-The application is distributed as a Python script and is not compiled: Python 3 must be installed on your system. Contributions to improve and expand the project are welcome!
+#### Available versions
+
+| Version | Systems | Status |
+|---|---|---|
+| **AppImage** | Linux | Available |
+| **Python script** | Windows, macOS, Linux | Available |
+| **Executable (`.exe`)** | Windows | Coming soon |
+
+Contributions to improve and expand the project are welcome!
 
 #### Credits & Acknowledgements
 
@@ -50,6 +59,25 @@ The application is distributed as a Python script and is not compiled: Python 3 
 - The app uses the beautiful [Flexoki](https://stephango.com/flexoki) colour scheme created by [Steph Ango](https://stephango.com/).
 
 #### Usage
+
+##### AppImage (Linux)
+
+No Python or Tkinter installation is needed. Make the file executable, then run it:
+
+~~~bash
+chmod +x SWOSForge_XX.AppImage
+./SWOSForge_XX.AppImage
+~~~
+
+You can also enable **"Allow executing file as program"** (or similar) in the file's properties and double-click it.
+
+If it does not start because FUSE is missing, run:
+
+~~~bash
+./SWOSForge_XX.AppImage --appimage-extract-and-run
+~~~
+
+##### Python script
 
 - **Windows:**
 
@@ -63,7 +91,7 @@ python SWOSForge_XX.py
 python3 SWOSForge_XX.py
 ~~~
 
-#### Requirements
+#### Requirements (Python version only)
 
 - **Python 3.8 or newer**.
 - **Tkinter** is required for the graphical interface.
@@ -71,7 +99,7 @@ python3 SWOSForge_XX.py
 
 No other third-party Python packages are required for normal use.
 
-#### Installing Python and Tkinter
+#### Installing Python and Tkinter (Python version only)
 
 **Windows**
 - Download Python from [python.org/downloads](https://www.python.org/downloads/) and run the installer.
@@ -117,7 +145,8 @@ A small test window should open. If it does not, install the Tkinter package pro
 
 ### Panoramica
 
-**SWOS Forge** è un'applicazione Python per modificare i file di salvataggio delle carriere (`.CAR`) di **Sensible World of Soccer (SWOS)**.
+**SWOS Forge** è un'applicazione per modificare i file di salvataggio delle carriere (`.CAR`) di **Sensible World of Soccer (SWOS)**.  
+È disponibile come **AppImage per Linux** e come script **Python**. Prossimamente anche in versione `.exe` per Windows.
 
 **Versioni di SWOS supportate:**
 1. **Sensible World of Soccer United**
@@ -153,7 +182,15 @@ L'applicazione consente di modificare:
 - **File recenti** e cartelle di lavoro memorizzate.
 - Supporto opzionale al trascinamento dei file (drag-and-drop) tramite `tkinterdnd2` (`pip install tkinterdnd2`).
 
-L'applicazione viene distribuita come script Python e non è compilata: è necessario che Python 3 sia installato sul sistema. Sono graditi contributi per migliorare e ampliare il progetto!
+#### Versioni disponibili
+
+| Versione | Sistemi | Stato |
+|---|---|---|
+| **AppImage** | Linux | Disponibile |
+| **Script Python** | Windows, macOS, Linux | Disponibile |
+| **Eseguibile (`.exe`)** | Windows | Prossimamente |
+
+Sono graditi contributi per migliorare e ampliare il progetto!
 
 #### Crediti e ringraziamenti
 
@@ -161,6 +198,25 @@ L'applicazione viene distribuita come script Python e non è compilata: è neces
 - L'app utilizza il bellissimo schema colori [Flexoki](https://stephango.com/flexoki) creato da [Steph Ango](https://stephango.com/).
 
 #### Utilizzo
+
+##### AppImage (Linux)
+
+Non è necessario installare Python o Tkinter. Rendi il file eseguibile e avvialo:
+
+~~~bash
+chmod +x SWOSForge_XX.AppImage
+./SWOSForge_XX.AppImage
+~~~
+
+In alternativa, attiva **"Consenti l'esecuzione del file come programma"** (o voce simile) nelle proprietà del file e fai doppio clic.
+
+Se non si avvia perché manca FUSE, esegui:
+
+~~~bash
+./SWOSForge_XX.AppImage --appimage-extract-and-run
+~~~
+
+##### Script Python
 
 - **Windows:**
 
@@ -174,7 +230,7 @@ python SWOSForge_XX.py
 python3 SWOSForge_XX.py
 ~~~
 
-#### Requisiti
+#### Requisiti (solo versione Python)
 
 - **Python 3.8 o versione successiva**.
 - **Tkinter** è necessario per l'interfaccia grafica.
@@ -182,7 +238,7 @@ python3 SWOSForge_XX.py
 
 Per il normale utilizzo non sono richiesti altri pacchetti Python di terze parti.
 
-#### Installazione di Python e Tkinter
+#### Installazione di Python e Tkinter (solo versione Python)
 
 **Windows**
 - Scarica Python da [python.org/downloads](https://www.python.org/downloads/) ed esegui il programma di installazione.
@@ -208,13 +264,13 @@ Verifica l'installazione:
 python3 --version
 ~~~
 
-On Windows, you can use:
+Su Windows puoi usare:
 
 ~~~bash
 python --version
 ~~~
 
-To check that Tkinter is available on Linux, run:
+Per verificare che Tkinter sia disponibile su Linux, esegui:
 
 ~~~bash
 python3 -m tkinter
