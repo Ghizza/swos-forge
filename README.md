@@ -63,20 +63,6 @@ python SWOSForge_XX.py
 python3 SWOSForge_XX.py
 ~~~
 
-You can also open a `.CAR` file directly:
-
-- **Windows:**
-
-~~~bash
-python SWOSForge_XX.py path/to/SAVE.CAR
-~~~
-
-- **macOS / Linux:**
-
-~~~bash
-python3 SWOSForge_XX.py path/to/SAVE.CAR
-~~~
-
 #### Requirements
 
 - **Python 3.8 or newer**.
@@ -186,20 +172,6 @@ python SWOSForge_XX.py
 
 ~~~bash
 python3 SWOSForge_XX.py
-~~~
-
-È anche possibile aprire direttamente un file `.CAR`:
-
-- **Windows:**
-
-~~~bash
-python SWOSForge_XX.py path/to/SAVE.CAR
-~~~
-
-- **macOS / Linux:**
-
-~~~bash
-python3 SWOSForge_XX.py path/to/SAVE.CAR
 ~~~
 
 #### Requisiti
