@@ -7,7 +7,7 @@
 ### Overview
 
 **SWOS Forge** is an application for editing `.CAR` career save files from **Sensible World of Soccer (SWOS)**.  
-It's available as a **Windows `.exe`**, a **Linux AppImage** and a **Python** script.
+It's [available](https://github.com/Ghizza/swos-forge/releases) as a **Windows `.exe`**, a **Linux AppImage** and a **Python** script.
 
 **Supported Sensible World of Soccer versions:**
 
@@ -147,7 +147,7 @@ A small test window should open. If it does not, install the Tkinter package pro
 ### Panoramica
 
 **SWOS Forge** è un'applicazione per modificare i file di salvataggio delle carriere (`.CAR`) di **Sensible World of Soccer (SWOS)**.  
-È disponibile come **`.exe` per Windows**, **AppImage per Linux** e script **Python**.
+È [disponibile](https://github.com/Ghizza/swos-forge/releases) come **`.exe` per Windows**, **AppImage per Linux** e script **Python**.
 
 **Versioni di Sensible World of Soccer supportate:**
 
