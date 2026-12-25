@@ -17,23 +17,23 @@ It's available as a **Windows `.exe`**, a **Linux AppImage** and a **Python** sc
 
 SWOS Forge automatically identifies the game version when opening a career save.
 
-It allows you to modify the following:
+### Features
 
 **Players**
-- Edit the seven **skills** (`PA`, `VE`, `HE`, `TA`, `CO`, `SP`, `FI`), each from `0` to `7`.
-- Edit **nationality**, **role** (`G`, `RB`, `D`, `LB`, `RW`, `M`, `LW`, `A`), **value**, **form** (`-102..100`), **In-Form** status (with a live actual-value preview), and **appearance** (skin tone and hair).
-- Edit **health status** (injuries) and heal the whole squad at once (**Set all fit**).
-- Edit **disciplinary status** (cards and suspensions per competition) and clear all players' cards at once (**Clear all cards**).
-- Edit **shirt numbers** (with duplicate detection and a one-click **Fix duplicate #** action).
-- **Search, filter and sort** the squad by name, shirt number, position, status, nation, In-Form status, skills and other table columns.
-- View player skills with optional colour highlighting and rating stars.
+- Editing of the seven **skills** (`PA`, `VE`, `HE`, `TA`, `CO`, `SP`, `FI`), each with a value from `0` to `7`.
+- Editing of **nationality**, **role** (`G`, `RB`, `D`, `LB`, `RW`, `M`, `LW`, `A`), **value**, **form** (`-102..100`), **In-Form** status (with a live preview of the actual value), and **appearance** (skin tone and hair).
+- **Health and injuries management**, including the option to heal the entire squad at once (**Set all fit**).
+- **Disciplinary status management** (cards and suspensions per competition), with an option to clear all players' cards at once (**Clear all cards**).
+- **Shirt number management**, including duplicate detection and a one-click **Fix duplicate #** action.
+- **Squad search, filtering and sorting** by name, shirt number, position, status, nation, In-Form status, skills and other table columns.
+- Player skill display with optional colour highlighting and rating stars.
 
 **Club**
-- Edit **Home & Away kits** with a live preview and a **Swap Home / Away** button.
-- SWOS United supports all **50 colours** and **10 shirt patterns**.
-- SWOS 2020 and SWOS 96/97 support the classic **10 colours** and **4 shirt styles**.
-- Set the **bank balance** to a specific amount or choose from presets (up to €100,000,000).
-- **Reset transfer totals** (buys, sales and season transfer slots).
+- **Home and Away kit editing**, with a live preview and a **Swap Home / Away** button.
+- Support for all **50 colours** and **10 shirt patterns** in SWOS United.
+- Support for the classic **10 colours** and **4 shirt styles** in SWOS 2020 and SWOS 96/97.
+- **Bank balance management**, with the option to set a specific amount or choose from presets (up to €100,000,000).
+- **Transfer totals reset** (buys, sales and season transfer slots).
 
 ![Screenshot](screenshot.png)
 
@@ -46,16 +46,18 @@ It allows you to modify the following:
 
 Contributions to improve and expand the project are welcome!
 
-#### Credits & Acknowledgements
+### Credits & Acknowledgements
 
 - Special thanks and credit go to **aerofan**, whose ongoing contributions play a key role in continuously expanding and improving the project.
-- The app uses the beautiful [Flexoki](https://stephango.com/flexoki) colour scheme created by [Steph Ango](https://stephango.com/).
+- The app uses the beautiful [Flexoki](https://stephango.com/) colour scheme created by [Steph Ango](https://stephango.com/).
 
-#### Usage
+### Usage
+
+**Note:** In the commands and filenames below, replace `X.X.X` with the actual version number of the file you downloaded. Make sure the filename matches the downloaded file exactly.
 
 ##### Executable (Windows)
 
-Just double-click `SWOSForge-vX.X.X.exe `.
+Just double-click `SWOSForge-vX.X.X.exe`.
 
 If Windows SmartScreen blocks the first launch, and you downloaded the file from the official project page, click **More info** and then **Run anyway**.
 
@@ -64,7 +66,7 @@ If Windows SmartScreen blocks the first launch, and you downloaded the file from
 Make the file executable, then run it:
 
 ~~~bash
-chmod +x SWOSForge-vX.X.X-x86_64.AppImage 
+chmod +x SWOSForge-vX.X.X-x86_64.AppImage
 ./SWOSForge-vX.X.X-x86_64.AppImage
 ~~~
 
@@ -138,7 +140,7 @@ python3 -m tkinter
 
 A small test window should open. If it does not, install the Tkinter package provided by your Linux distribution.
 
-\* **Important for SWOS 2020:** keep the matching `.DB` file in the same folder as the `.CAR` save, with the same base filename. SWOS Forge uses this companion file to distinguish SWOS 2020 saves from SWOS 96/97 saves. If the `.DB` file is missing, a SWOS 2020 save may be identified as SWOS 96/97.
+* **Important for SWOS 2020:** keep the matching `.DB` file in the same folder as the `.CAR` save, with the same base filename. SWOS Forge uses this companion file to distinguish SWOS 2020 saves from SWOS 96/97 saves. If the `.DB` file is missing, a SWOS 2020 save may be identified as SWOS 96/97.
 
 ---
 
@@ -155,28 +157,28 @@ A small test window should open. If it does not, install the Tkinter package pro
 
 SWOS Forge identifica automaticamente la versione del gioco quando viene aperto un salvataggio di carriera.
 
-L'applicazione consente di modificare:
+### Funzionalità
 
 **Giocatori**
-- Modificare le sette **abilità** (`PA`, `VE`, `HE`, `TA`, `CO`, `SP`, `FI`), ciascuna con valori da `0` a `7`.
-- Modificare **nazionalità**, **ruolo** (`G`, `RB`, `D`, `LB`, `RW`, `M`, `LW`, `A`), **valore**, **forma** (`-102..100`), stato **In-Form** (con anteprima in tempo reale del valore effettivo) e **aspetto** (carnagione e capelli).
-- Modificare lo **stato di salute** (infortuni) e rimettere in forma l'intera rosa in una sola volta (**Set all fit**).
-- Modificare lo **stato disciplinare** (cartellini e squalifiche per competizione) e azzerare i cartellini di tutti i giocatori in una sola volta (**Clear all cards**).
-- Modificare i **numeri di maglia**, con rilevamento dei duplicati e un'azione **Fix duplicate #** eseguibile con un solo clic.
-- **Cercare, filtrare e ordinare** la rosa per nome, numero di maglia, posizione, stato, nazionalità, stato In-Form, abilità e altre colonne della tabella.
-- Visualizzare le abilità dei giocatori con evidenziazione opzionale a colori e stelle di valutazione.
+- Modifica delle sette **abilità** (`PA`, `VE`, `HE`, `TA`, `CO`, `SP`, `FI`), ciascuna con valori da `0` a `7`.
+- Modifica di **nazionalità**, **ruolo** (`G`, `RB`, `D`, `LB`, `RW`, `M`, `LW`, `A`), **valore**, **forma** (`-102..100`), stato **In-Form** (con anteprima in tempo reale del valore effettivo) e **aspetto** (carnagione e capelli).
+- Gestione dello **stato di salute** (infortuni), con possibilità di rimettere in forma l'intera rosa in una sola volta (**Set all fit**).
+- Gestione dello **stato disciplinare** (cartellini e squalifiche per competizione), con possibilità di azzerare i cartellini di tutti i giocatori in una sola volta (**Clear all cards**).
+- Gestione dei **numeri di maglia**, con rilevamento dei duplicati e un'azione **Fix duplicate #** eseguibile con un solo clic.
+- **Ricerca, filtri e ordinamento** della rosa per nome, numero di maglia, posizione, stato, nazionalità, stato In-Form, abilità e altre colonne della tabella.
+- Visualizzazione delle abilità dei giocatori con evidenziazione opzionale a colori e stelle di valutazione.
 
 **Squadra**
-- Modificare le **divise Home e Away** con anteprima in tempo reale e un pulsante **Swap Home / Away** per scambiarle.
-- SWOS United supporta tutti i **50 colori** e i **10 motivi delle maglie**.
-- SWOS 2020 e SWOS 96/97 supportano i classici **10 colori** e i **4 stili di maglia**.
-- Impostare il **saldo bancario** a un importo specifico oppure scegliere tra valori predefiniti (fino a €100.000.000).
-- **Azzerare i totali dei trasferimenti** (acquisti, vendite e slot trasferimenti stagionali).
+- Modifica delle **divise Home e Away**, con anteprima in tempo reale e un pulsante **Swap Home / Away** per scambiarle.
+- Supporto a tutti i **50 colori** e ai **10 motivi delle maglie** in SWOS United.
+- Supporto ai classici **10 colori** e ai **4 stili di maglia** in SWOS 2020 e SWOS 96/97.
+- Gestione del **saldo bancario**, con possibilità di impostare un importo specifico oppure scegliere tra valori predefiniti (fino a €100.000.000).
+- **Azzeramento dei totali dei trasferimenti** (acquisti, vendite e slot trasferimenti stagionali).
 
 ![Screenshot](screenshot.png)
 
 **Sicurezza e gestione del lavoro**
-- **Annulla / Ripristina** (`Ctrl+Z` / `Ctrl+Y`) per le modifiche.
+- **Annullamento e ripristino** (`Ctrl+Z` / `Ctrl+Y`) delle modifiche.
 - **Anteprima delle modifiche e avvisi** prima del salvataggio.
 - **Backup automatici** accanto al file modificato: `NOME.bak` conserva il file originale prima della prima modifica, mentre da `NOME.prev1.bak` a `NOME.prev3.bak` vengono mantenute le tre versioni precedenti più recenti.
 - **File recenti** e cartelle di lavoro memorizzate.
@@ -184,25 +186,27 @@ L'applicazione consente di modificare:
 
 Sono graditi contributi per migliorare e ampliare il progetto!
 
-#### Crediti e ringraziamenti
+### Crediti e ringraziamenti
 
-- Un ringraziamento e un credito speciale vanno ad **aerofan**, il cui contributo costante è fondamentale per estendere e migliorare continuamente l'applicazione.  
-- L'app utilizza il bellissimo schema colori [Flexoki](https://stephango.com/flexoki) creato da [Steph Ango](https://stephango.com/).
+- Un ringraziamento e un credito speciale vanno ad **aerofan**, il cui contributo costante è fondamentale per estendere e migliorare continuamente l'applicazione.
+- L'app utilizza il bellissimo schema colori [Flexoki](https://stephango.com/) creato da [Steph Ango](https://stephango.com/).
 
-#### Utilizzo
+### Utilizzo
+
+**Nota:** Nei comandi e nei nomi dei file riportati di seguito, sostituisci `X.X.X` con il numero effettivo della versione del file scaricato. Assicurati che il nome corrisponda esattamente a quello del file scaricato.
 
 ##### Eseguibile (Windows)
 
-Eseguire `SWOSForge_vX.X.X.exe`.
+Esegui `SWOSForge-vX.X.X.exe` con un doppio clic.
 
-Se Windows SmartScreen blocca il primo avvio, e hai scaricato il file dalla pagina ufficiale del progetto, clicca su **Ulteriori informazioni** e poi su **Esegui comunque**.
+Se Windows SmartScreen blocca il primo avvio, dopo aver verificato di aver scaricato il file dalla pagina ufficiale del progetto, clicca su **Ulteriori informazioni** e poi su **Esegui comunque**.
 
 ##### AppImage (Linux)
 
 Non è necessario installare Python o Tkinter. Rendi il file eseguibile e avvialo:
 
 ~~~bash
-chmod +x SWOSForge-vX.X.X-x86_64.AppImage 
+chmod +x SWOSForge-vX.X.X-x86_64.AppImage
 ./SWOSForge-vX.X.X-x86_64.AppImage
 ~~~
 
@@ -276,4 +280,4 @@ python3 -m tkinter
 
 Dovrebbe aprirsi una piccola finestra di test. In caso contrario, installa il pacchetto Tkinter fornito dalla tua distribuzione Linux.
 
-\* **Importante per SWOS 2020:** mantieni il file `.DB` corrispondente nella stessa cartella del salvataggio `.CAR`, con lo stesso nome di base. SWOS Forge utilizza questo file associato per distinguere i salvataggi di SWOS 2020 da quelli di SWOS 96/97. Se il file `.DB` è assente, un salvataggio di SWOS 2020 potrebbe essere identificato come SWOS 96/97.
+* **Importante per SWOS 2020:** mantieni il file `.DB` corrispondente nella stessa cartella del salvataggio `.CAR`, con lo stesso nome di base. SWOS Forge utilizza questo file associato per distinguere i salvataggi di SWOS 2020 da quelli di SWOS 96/97. Se il file `.DB` è assente, un salvataggio di SWOS 2020 potrebbe essere identificato come SWOS 96/97.
