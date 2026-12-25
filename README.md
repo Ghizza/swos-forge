@@ -7,7 +7,7 @@
 ### Overview
 
 **SWOS Forge** is an application for editing `.CAR` career save files from **Sensible World of Soccer (SWOS)**.  
-It's available as a **Linux AppImage** and as a **Python** script. A Windows `.exe` is coming soon.
+It's available as a **Windows `.exe`**, a **Linux AppImage** and a **Python** script.
 
 **Supported SWOS versions:**
 1. **Sensible World of Soccer United**
@@ -43,14 +43,6 @@ It allows you to modify the following:
 - **Recent files** and remembered working folders.
 - Optional drag-and-drop support with `tkinterdnd2` (`pip install tkinterdnd2`).
 
-#### Available versions
-
-| Version | Systems | Status |
-|---|---|---|
-| **AppImage** | Linux | Available |
-| **Python script** | Windows, macOS, Linux | Available |
-| **Executable (`.exe`)** | Windows | Coming soon |
-
 Contributions to improve and expand the project are welcome!
 
 #### Credits & Acknowledgements
@@ -60,13 +52,19 @@ Contributions to improve and expand the project are welcome!
 
 #### Usage
 
+##### Executable (Windows)
+
+Just double-click `SWOSForge-vX.X.X.exe `.
+
+If Windows SmartScreen blocks the first launch, and you downloaded the file from the official project page, click **More info** and then **Run anyway**.
+
 ##### AppImage (Linux)
 
-No Python or Tkinter installation is needed. Make the file executable, then run it:
+Make the file executable, then run it:
 
 ~~~bash
-chmod +x SWOSForge_XX.AppImage
-./SWOSForge_XX.AppImage
+chmod +x SWOSForge-vX.X.X-x86_64.AppImage 
+./SWOSForge-vX.X.X-x86_64.AppImage
 ~~~
 
 You can also enable **"Allow executing file as program"** (or similar) in the file's properties and double-click it.
@@ -74,7 +72,7 @@ You can also enable **"Allow executing file as program"** (or similar) in the fi
 If it does not start because FUSE is missing, run:
 
 ~~~bash
-./SWOSForge_XX.AppImage --appimage-extract-and-run
+./SWOSForge-vX.X.X-x86_64.AppImage --appimage-extract-and-run
 ~~~
 
 ##### Python script
@@ -82,13 +80,13 @@ If it does not start because FUSE is missing, run:
 - **Windows:**
 
 ~~~bash
-python SWOSForge_XX.py
+python SWOSForge-vX.X.X.py
 ~~~
 
 - **macOS / Linux:**
 
 ~~~bash
-python3 SWOSForge_XX.py
+python3 SWOSForge-vX.X.X.py
 ~~~
 
 #### Requirements (Python version only)
@@ -146,7 +144,7 @@ A small test window should open. If it does not, install the Tkinter package pro
 ### Panoramica
 
 **SWOS Forge** è un'applicazione per modificare i file di salvataggio delle carriere (`.CAR`) di **Sensible World of Soccer (SWOS)**.  
-È disponibile come **AppImage per Linux** e come script **Python**. Prossimamente anche in versione `.exe` per Windows.
+È disponibile come **`.exe` per Windows**, **AppImage per Linux** e script **Python**.
 
 **Versioni di SWOS supportate:**
 1. **Sensible World of Soccer United**
@@ -182,14 +180,6 @@ L'applicazione consente di modificare:
 - **File recenti** e cartelle di lavoro memorizzate.
 - Supporto opzionale al trascinamento dei file (drag-and-drop) tramite `tkinterdnd2` (`pip install tkinterdnd2`).
 
-#### Versioni disponibili
-
-| Versione | Sistemi | Stato |
-|---|---|---|
-| **AppImage** | Linux | Disponibile |
-| **Script Python** | Windows, macOS, Linux | Disponibile |
-| **Eseguibile (`.exe`)** | Windows | Prossimamente |
-
 Sono graditi contributi per migliorare e ampliare il progetto!
 
 #### Crediti e ringraziamenti
@@ -199,13 +189,19 @@ Sono graditi contributi per migliorare e ampliare il progetto!
 
 #### Utilizzo
 
+##### Eseguibile (Windows)
+
+Eseguire `SWOSForge_vX.X.X.exe`.
+
+Se Windows SmartScreen blocca il primo avvio, e hai scaricato il file dalla pagina ufficiale del progetto, clicca su **Ulteriori informazioni** e poi su **Esegui comunque**.
+
 ##### AppImage (Linux)
 
 Non è necessario installare Python o Tkinter. Rendi il file eseguibile e avvialo:
 
 ~~~bash
-chmod +x SWOSForge_XX.AppImage
-./SWOSForge_XX.AppImage
+chmod +x SWOSForge-vX.X.X-x86_64.AppImage 
+./SWOSForge-vX.X.X-x86_64.AppImage
 ~~~
 
 In alternativa, attiva **"Consenti l'esecuzione del file come programma"** (o voce simile) nelle proprietà del file e fai doppio clic.
@@ -213,7 +209,7 @@ In alternativa, attiva **"Consenti l'esecuzione del file come programma"** (o vo
 Se non si avvia perché manca FUSE, esegui:
 
 ~~~bash
-./SWOSForge_XX.AppImage --appimage-extract-and-run
+./SWOSForge-vX.X.X-x86_64.AppImage --appimage-extract-and-run
 ~~~
 
 ##### Script Python
@@ -221,13 +217,13 @@ Se non si avvia perché manca FUSE, esegui:
 - **Windows:**
 
 ~~~bash
-python SWOSForge_XX.py
+python SWOSForge-vX.X.X.py
 ~~~
 
 - **macOS / Linux:**
 
 ~~~bash
-python3 SWOSForge_XX.py
+python3 SWOSForge-vX.X.X.py
 ~~~
 
 #### Requisiti (solo versione Python)
