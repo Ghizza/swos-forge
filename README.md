@@ -96,7 +96,6 @@ python3 SWOSForge-vX.X.X.py
 
 - **Python 3.8 or newer**.
 - **Tkinter** is required for the graphical interface.
-- **tkinterdnd2** is optional and only required for drag-and-drop support.
 
 No other third-party Python packages are required for normal use.
 
@@ -236,7 +235,6 @@ python3 SWOSForge-vX.X.X.py
 
 - **Python 3.8 o versione successiva**.
 - **Tkinter** è necessario per l'interfaccia grafica.
-- **tkinterdnd2** è opzionale ed è necessario solo per il supporto al trascinamento dei file (drag-and-drop).
 
 Per il normale utilizzo non sono richiesti altri pacchetti Python di terze parti.
 
