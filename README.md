@@ -10,9 +10,11 @@
 It's available as a **Windows `.exe`**, a **Linux AppImage** and a **Python** script.
 
 **Supported Sensible World of Soccer versions:**
+
 1. SWOS United
 2. SWOS 2020
 3. SWOS 96/97
+
 SWOS Forge automatically identifies the game version when opening a career save.
 
 It allows you to modify the following:
@@ -146,6 +148,7 @@ A small test window should open. If it does not, install the Tkinter package pro
 È disponibile come **`.exe` per Windows**, **AppImage per Linux** e script **Python**.
 
 **Versioni di Sensible World of Soccer supportate:**
+
 1. SWOS United
 2. SWOS 2020
 3. SWOS 96/97
